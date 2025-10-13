@@ -10,7 +10,8 @@
 
  # Kiszámolom  a határfrekvenciát
 <img width="254" height="372" alt="image" src="https://github.com/user-attachments/assets/6e187ef0-fba8-43f7-8143-454e71391c7f" />
-
+|---|----|
+|100|0,108|
 
 
 <img width="744" height="458" alt="image" src="https://github.com/user-attachments/assets/25a97e81-f44b-4951-85e1-2b57b371b2b0" />
