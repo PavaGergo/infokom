@@ -3,7 +3,7 @@
 **Mérés helye**: Miskolci SZC Kandó Kálmán Informatikai Technikum  
 **Mérés időpontja**: 2025.12.08.  
 **Mérő műszerek**: METEK HD - SV:1.17.2002 - SN: 2109010000052  
-**Felelős személy**: Páva Gergő  
+**Felelős személy**: Páva Gergő
 **Cél**: A DVB-T jel minőségi paramétereinek mérése.  
 
 ---
@@ -34,54 +34,58 @@ A mérési pont a **V3 LABOR**, ahol a DVB-T adások vételének minőségét é
 
 | Paraméter           | Érték |
 |---------------------|-------|
-| Adó frekvencia       | 666 MHz |
+| Adó frekvencia       | 634 MHz |
 | Sávszélesség         | 8MHz |
-| Moduláció típusa     | 64-QAM, 8K, 1/4 |
-| Jelerősség (RSSI)    | 63.8 dBu |
-| MER                  | 29.0 dB |
-| Noise Margin         | 12.0 |
-| Hiba nélkül vett adás időtartama | 200 sec |  
+| Moduláció típusa     | DVBT / QPSK / 8K, 1/32 |
+| Jelerősség (RSSI)    | 46 dBu |
+| MER                  | 29.1 dB |
+| Noise Margin         | 25.3 |
+| Hiba nélkül vett adás időtartama | 129 sec |  
 
 
-<details>  
   <summary> A Miskolci TV adótorony által sugárzott frekvenciák </summary>
-  <img src="https://sandorpeteer.github.io/tavkozles/img/miskolciTV.png" alt="Miskolci TV adások" />
-</details>
+  <img width="885" height="359" alt="image" src="https://github.com/user-attachments/assets/9b057089-3247-45e1-b25c-071843c07b5b" />
 
-<details>  
-  <summary> A CH45 -ös csatornán mért spektrum </summary>
+
   
-</details>
+  <summary> Miskolci TV mért spektrum </summary>
+  <img width="934" height="525" alt="image" src="https://github.com/user-attachments/assets/4672bcb5-1573-4fd7-bdd9-8810ba2f5ef7" />
 
-<details>  
-  <summary> A CH45 -ös csatornán mért jelerősség, jel/zaj viszony, és bithibák </summary>
-  <img src="https://sandorpeteer.github.io/tavkozles/img/its_snapshot_0002.bmp" alt="NOISE MARGIN" />
-</details>
 
-<details>  
-  <summary> A CH45 -ös csatorna konstellációs diagramja </summary>
-  <img src="https://sandorpeteer.github.io/tavkozles/img/its_snapshot_0004.bmp" alt="CONSTELLATION" />
-</details>
 
-<details>  
+  
+  <summary> Miskolci TV mért jelerősség, jel/zaj viszony, és bithibák </summary>
+  <img width="927" height="568" alt="image" src="https://github.com/user-attachments/assets/a2ec8733-374f-4e1b-8400-fec2245621c2" />
+
+
+
+  
+  <summary> Miskolci TV konstellációs diagramja </summary>
+  <img width="931" height="532" alt="image" src="https://github.com/user-attachments/assets/aa5913c1-2b8f-44cb-93e1-1721eb08f7b5" />
+
+
+
+  
   <summary> A CH45 -ös csatornán a DUNATV HD jelszint és TV adás </summary>
-  <img src="https://sandorpeteer.github.io/tavkozles/img/its_snapshot_0003.bmp" alt="DUNATV" />
-</details>
+  <img width="928" height="532" alt="image" src="https://github.com/user-attachments/assets/07b8abbf-474d-4ea4-a3c9-10eca0638a50" />
 
-<details>  
-  <summary> A CH45 -ös csatornán a DUNATV HD műsora </summary>
-  <img src="https://sandorpeteer.github.io/tavkozles/img/its_snapshot_0005.bmp" alt="DUNATV" />
-</details>
+
+
+  
+  <summary> Miskolci TV műsora </summary>
+  <img width="925" height="556" alt="image" src="https://github.com/user-attachments/assets/77bb563c-6981-482f-ab02-48c4d656a1f9" />
+
+
 
 <br>
 
 ### 4. **Mérési eredmények**
 
-- **Jelerősség**: A mért jelerősség **64 dBu**. Ez az érték stabil volt **200 másodperces időtartam alatt**, és megfelel a DVB-T előírásoknak. A mérési helyen a jel optimális volt.  
+- **Jelerősség**: A mért jelerősség **46 dBu**. Ez az érték stabil volt **129 másodperces időtartam alatt**, és megfelel a DVB-T előírásoknak. A mérési helyen a jel optimális volt.  
  
-- **Modulációs paraméterek**: A **64-QAM** moduláció esetén a mért jel/zaj viszony (SNR) **12 dB** körül váltakozott, ami megfelel a követelményeknek.  
+- **Modulációs paraméterek**: A **DVBT/QPSK** moduláció esetén a mért jel/zaj viszony (SNR) **25.3 dB** körül váltakozott, ami megfelel a követelményeknek.  
 
-- **Modulation Error Ratio (MER)**: A mért MER érték **28.2 dB** volt, amely azt mutatja, hogy a vétel **probléma mentes** volt.  
+- **Modulation Error Ratio (MER)**: A mért MER érték **29.1 dB** volt, amely azt mutatja, hogy a vétel **probléma mentes** volt.  
 
 ### 5. **Elemzés**
 
@@ -100,5 +104,6 @@ Ha szükséges, meg kell vizsgálni az antennarendszer fejlesztésének lehetős
 ---
 
 **Aláírás**:  
-Felelős mérő személy: ..............................  
-Dátum: .............................................
+Felelős mérő személy: Páva Gergő
+Dátum: 2025.12.08.
+
