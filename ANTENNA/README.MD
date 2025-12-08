@@ -1,9 +1,9 @@
 ## DVB-T MÉRÉSI JEGYZŐKÖNYV
 
 **Mérés helye**: Miskolci SZC Kandó Kálmán Informatikai Technikum  
-**Mérés időpontja**: 2024.10.03.  
+**Mérés időpontja**: 2025.12.08.  
 **Mérő műszerek**: METEK HD - SV:1.17.2002 - SN: 2109010000052  
-**Felelős személy**: Sándor Péter  
+**Felelős személy**: Páva Gergő  
 **Cél**: A DVB-T jel minőségi paramétereinek mérése.  
 
 ---
