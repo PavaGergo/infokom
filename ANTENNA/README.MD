@@ -50,7 +50,7 @@ A mérési pont a **V3 LABOR**, ahol a DVB-T adások vételének minőségét é
 
 <details>  
   <summary> A CH45 -ös csatornán mért spektrum </summary>
-  <img src="https://sandorpeteer.github.io/tavkozles/img/its_snapshot_0001.bmp" alt="CH45" />
+  
 </details>
 
 <details>  
